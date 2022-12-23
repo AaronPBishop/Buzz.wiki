@@ -39,8 +39,16 @@ So that I can easily log out to keep my information secure.
 
 # Messaging/ Channels
 
-*
+* As a logged in user, i want to be redirected to my latest sessioned organization. 
+   * I want to be able to see all my associated organizations, channels, DMs, and group DMs.
+   * DMs
+   * Images
+   * Group DMs
+   * Organization [post]
 
 # Bonus
 
 * Mentions 
+* Emomjis
+* Interactive code block
+* upload photos/ files from PC
