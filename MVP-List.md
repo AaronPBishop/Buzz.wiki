@@ -23,9 +23,5 @@ Buzz is a slack like application with an extra BUZZ!
 ## 6. Group Direct Messages (Group DMs)
 * Users can initiate messages between multiple users within the same group message.
 
-
-## 7. User Mentions 
-* Users will be able to highlight and notify other users within the same organization, and mention users will be notified.  
-
-## 8. Search Bar
+## 7. Search Bar
 * Users are able to search for messages, channels, and users within the organization.
