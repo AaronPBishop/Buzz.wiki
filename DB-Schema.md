@@ -1,1 +1,1 @@
-Welcome to the Buzz wiki!
+![Untitled](https://user-images.githubusercontent.com/95322089/212580669-6e2d1edd-5635-4584-882e-dba9258813c6.png)
